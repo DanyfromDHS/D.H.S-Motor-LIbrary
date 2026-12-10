@@ -1,17 +1,17 @@
-#include <Arduino.h>
-#include <Motor.h>
+#include "Arduino.h"
+#include "Motor.h"
 
-Motor::Motor(int pinEn, int pin){
-    _pin = pin;
-    _2pin = pin + 1;
-    _pinEn = pinEn;
+Motor::Motor(int frec){
+    _frec = frec;
+    Serial.bregin(_frec)
 }
 
-void Motor::begin(int frec){
-    _frec = frec;
+void Motor::begin(int pin, int pinEn){
+    _pin = pin;
+    int _2pin = _pin + 1;
     pinMode(_pin, OUTPUT);
+    pinMode(_2pin, OUTPUT);
     pinMode(_pinEn, OUTPUT);
-    Serial.begin(_frec);
 }
 
 void  Motor::driveTime(int motor, int time, int vel, int pinEn){
