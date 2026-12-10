@@ -5,8 +5,8 @@
 
 class Motor{
   public:
-    Motor(int pin, int pinEn);
-    void begin(int frec);
+    Motor(int pin, int pinEn, int frec);
+    void begin();
     void driveTime(int pin, int pinEn, int vel, int time);
   private:
       int _pin;
