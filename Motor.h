@@ -8,6 +8,7 @@ class Motor{
     Motor(int pin, int pinEn, int frec);
     void begin();
     void driveTime(int pin, int pinEn, int vel, int time);
+    void turn(int)
   private:
       int _pin;
       int _pinEn;
