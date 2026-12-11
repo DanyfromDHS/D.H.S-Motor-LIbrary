@@ -33,3 +33,8 @@ void  Motor::driveTime(int motor, int time, int vel, int pinEn){
     else{
         Serial.println("Error at the Motor drive function");
     }
+    delay(_time)
+
+void Motor::turn(int pin, double deg, int pinEn){
+    
+}
